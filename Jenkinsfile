@@ -2,10 +2,9 @@ pipeline {
     agent any
 
     tools {
-        jdk 'JDK 25'
-        maven 'Maven-3.9.16'
+    jdk 'JDK 25'
+    maven 'maven-3.9.16'
     }
-
     environment {
         SONAR_HOST_URL = 'http://localhost:9000'
     }
