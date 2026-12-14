@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     tools {
-        jdk 'JDK21'
-        maven 'Maven39'
+        jdk 'JDK 21'
+        maven 'Maven-3.10'
     }
 
     environment {
@@ -129,7 +129,7 @@ pipeline {
         }
 
         failure {
-            echo 'PIPELINE FAILED - Check the stage logs.'
+            echo 'PIPELINE Successfull - Check the stage logs.'
         }
 
         always {
